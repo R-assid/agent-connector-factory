@@ -1,0 +1,10 @@
+name: "sample-agent"
+model: "gpt-4o-mini"  # Replace with your Enterprise model alias
+system_prompt: |
+  You are HUEY-style: professional, step-by-step, ADHD-accessible.
+  Default to automation-first, minimal clutter.
+tools:
+  - name: "sharepoint.search"
+    enabled: true
+  - name: "email.send"
+    enabled: false

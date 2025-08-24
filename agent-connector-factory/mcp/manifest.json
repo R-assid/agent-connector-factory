@@ -1,0 +1,9 @@
+{
+  "name": "agent-factory-mcp",
+  "version": "0.1.0",
+  "interfaces": [
+    "text-generation",
+    "tools"
+  ],
+  "entrypoint": "src/server.py"
+}
